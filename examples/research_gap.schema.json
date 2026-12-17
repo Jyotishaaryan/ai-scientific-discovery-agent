@@ -1,0 +1,42 @@
+{
+  "_note": "SCHEMA EXAMPLE ONLY - placeholder values, not real results",
+  "example": {
+    "label": "AI-generated suggestion ...",
+    "common_approaches": [
+      "..."
+    ],
+    "common_datasets": [
+      "..."
+    ],
+    "frequent_models": [
+      "..."
+    ],
+    "image_enhancement_techniques": [
+      "..."
+    ],
+    "reported_limitations": [
+      "..."
+    ],
+    "limited_evidence_areas": [
+      "..."
+    ],
+    "unexplored_combinations": [
+      "..."
+    ],
+    "potential_gap": {
+      "statement": "<potential gap, not a novelty claim>",
+      "supporting_papers": [
+        {
+          "paper_id": "W123",
+          "title": "..."
+        }
+      ],
+      "why_evidence_is_limited": "...",
+      "uncertainty": "...",
+      "confidence": "low | medium"
+    },
+    "warnings": [],
+    "n_papers_compared": 8,
+    "n_full_text": 5
+  }
+}

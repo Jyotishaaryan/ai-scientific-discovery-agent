@@ -1,0 +1,68 @@
+{
+  "_note": "SCHEMA EXAMPLE ONLY - placeholder values, not real results",
+  "example": {
+    "provenance": "measured by Python",
+    "class_names": [
+      "..."
+    ],
+    "split_counts": {
+      "train": {},
+      "val": {},
+      "test": {}
+    },
+    "experiment_A": {
+      "id": "A",
+      "enhancement_enabled": false,
+      "training": {
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.0,
+            "train_acc": 0.0,
+            "val_loss": 0.0,
+            "val_acc": 0.0
+          }
+        ],
+        "best_epoch": 1,
+        "best_val_acc": 0.0
+      },
+      "metrics": {
+        "accuracy": 0.0,
+        "precision_macro": 0.0,
+        "recall_macro": 0.0,
+        "f1_macro": 0.0,
+        "per_class": {
+          "<class>": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0
+          ]
+        ]
+      },
+      "inference_time": {
+        "model_ms_mean": 0.0,
+        "pipeline_ms_mean": 0.0,
+        "protocol": {
+          "device": "cpu",
+          "batch_size": 1,
+          "warmup_runs": 10,
+          "timed_runs": 100,
+          "torch_threads": 1
+        }
+      }
+    },
+    "experiment_B": "<same shape, enhancement_enabled true>",
+    "comparison": [
+      {
+        "experiment": "...",
+        "accuracy": 0.0
+      }
+    ]
+  }
+}

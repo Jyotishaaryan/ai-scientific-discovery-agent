@@ -1,0 +1,72 @@
+{
+  "research_question": "Can image enhancement improve crop disease classification using a lightweight CNN?",
+  "dataset": {
+    "name": "PlantVillage",
+    "root": "data/dataset",
+    "classes": [
+      "Tomato___Early_blight",
+      "Tomato___Late_blight",
+      "Tomato___Leaf_Mold",
+      "Tomato___healthy"
+    ],
+    "max_images_per_class": 300,
+    "val_fraction": 0.15,
+    "test_fraction": 0.2
+  },
+  "degradation": {
+    "contrast_range": [
+      0.45,
+      0.75
+    ],
+    "brightness_shift_range": [
+      -40,
+      -10
+    ],
+    "blur_sigma_range": [
+      0.5,
+      2.0
+    ],
+    "noise_std_range": [
+      5,
+      20
+    ]
+  },
+  "enhancement": {
+    "technique": "clahe",
+    "clip_limit": 2.0,
+    "tile_grid": 8
+  },
+  "training": {
+    "model": "mobilenet_v3_small",
+    "pretrained": true,
+    "freeze_backbone": true,
+    "epochs": 5,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "img_size": 224,
+    "seed": 42
+  },
+  "evaluation": {
+    "inference_warmup_runs": 10,
+    "inference_timed_runs": 100,
+    "torch_threads": 1
+  },
+  "experiments": [
+    {
+      "id": "A",
+      "name": "Baseline",
+      "model": "MobileNetV3",
+      "input": "degraded images",
+      "enhancement_enabled": false
+    },
+    {
+      "id": "B",
+      "name": "Proposed method",
+      "model": "MobileNetV3",
+      "input": "same degraded images after enhancement",
+      "enhancement_enabled": true
+    }
+  ],
+  "notes": "Experiments A and B share the dataset split, class distribution, architecture, training settings, evaluation protocol and seed."
+}

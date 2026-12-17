@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/dataset/*
+!data/dataset/.gitkeep
+data/papers/*.pdf
+data/papers/index/
+results/*
+!results/.gitkeep
+!results/example_*
+*.pt
+.pytest_cache/

@@ -1,0 +1,38 @@
+{
+  "_note": "SCHEMA EXAMPLE ONLY - placeholder values, not real results",
+  "example": [
+    {
+      "paper_id": "W123",
+      "title": "<paper title>",
+      "year": 2024,
+      "status": "analyzed",
+      "evidence_source": "full_text_passages | abstract_only",
+      "research_problem": "<string or 'Not found'>",
+      "dataset": "...",
+      "number_of_classes": "...",
+      "model_or_algorithm": "...",
+      "image_preprocessing": "...",
+      "experimental_methodology": "...",
+      "evaluation_metrics": "...",
+      "reported_results": "...",
+      "limitations": "...",
+      "future_research": "...",
+      "evidence": [
+        {
+          "field": "dataset",
+          "passage_id": "W123:p4:c1",
+          "page": 4,
+          "quote": "<short exact quote>",
+          "quote_found_in_passage": true
+        }
+      ],
+      "passages_used": [
+        {
+          "passage_id": "W123:p4:c1",
+          "page": 4,
+          "text": "..."
+        }
+      ]
+    }
+  ]
+}
