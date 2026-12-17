@@ -9,6 +9,10 @@ The fixed question it works on: *"Can image enhancement improve crop disease cla
 
 AI suggestions and measured results are kept apart everywhere. The LLM never computes or edits a metric.
 
+![Discovery Agent: literature search to an indexed corpus](docs/demo.gif)
+
+*Live capture of pages 1 and 2 on 17 December 2026: OpenAlex search, open-access PDF download, text extraction, chunking and FAISS indexing, then the paper list with per-paper chunk counts. The 40-second run is time-lapsed. No Groq key was set in that session, so the LLM pages stay disabled and the banner says so.*
+
 ## Pipeline
 
 1. **Paper search** - queries OpenAlex, dedupes results, downloads only PDFs whose bytes are verified to be a PDF (`agents/paper_search.py`).
@@ -109,6 +113,14 @@ python run_experiments.py
 ```
 
 It uses the plan saved on page 5 if there is one, otherwise the default plan. Running it counts as approval. Outputs land in `results/`: `experiment_results.json/.csv`, `chart_*.png`, `confusion_matrix_*.png`, `checkpoints/`.
+
+## Screenshots
+
+| Research question and run controls | Literature search, one paper expanded |
+|---|---|
+| ![Research question page](docs/screenshot-research-question.png) | ![Literature search page](docs/screenshot-literature-search.png) |
+
+Both are stills from the same live run as the GIF above, not mockups.
 
 ## Tests
 
